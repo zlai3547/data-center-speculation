@@ -1,6 +1,6 @@
 # Which data centers should get power first?
 
-Python code for the paper "Which data centers should get power first?" by Zhijie Lai, Junjie Qin, Sen Li, Pramod Khargonekar, and Kameshwar Poolla.
+Python code for the paper "Which data centers should get power first?"
 
 ## How to run
 
