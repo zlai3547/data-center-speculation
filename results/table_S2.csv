@@ -1,0 +1,8 @@
+case,APA efficiency,APA withdrawal,APA viability,APA completion,APA unassigned,APA requests,MPA efficiency,MPA withdrawal,MPA viability,MPA completion,MPA unassigned,MPA requests
+Baseline,69.0,14.1,76.1,65.4,0.0,9.6,88.4,0.3,79.1,76.7,2.6,3.3
+sigma = 0.05,69.0,14.1,76.1,65.4,0.0,9.6,89.3,0.6,78.8,77.6,1.0,4.1
+sigma = 0.2,69.0,14.1,76.1,65.4,0.0,9.6,86.8,0.1,79.6,75.3,5.3,2.7
+Correlation 0.5,68.0,14.6,77.8,66.5,0.0,10.1,89.0,0.6,81.3,79.1,2.2,3.5
+Correlation -0.5,70.9,12.3,73.7,64.6,0.0,8.4,88.0,0.1,76.4,74.6,2.2,3.5
+Uniform,71.4,15.0,76.5,62.6,3.2,3.1,79.9,0.0,79.2,66.3,16.3,1.7
+Lower viability,70.5,0.1,62.4,48.6,21.9,1.5,73.7,0.0,65.5,47.7,27.1,1.3
